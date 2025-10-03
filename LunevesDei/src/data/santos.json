@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "nome": "São Domingos Sávio",
+    "imagens": [
+     "https://cruzterrasanta.com.br/_global/_ssf/ssf.aspx?d=/_upload/significados_de_santos/&arquivo=sao-domingos-saviojpg1572012182113.jpg"
+    ],
+    "frases": [
+      "Prefiro morrer a pecar!",
+      "Nada és pequeno aos olhos de Deus."
+    ],
+    "biografia": ""  
+  },
+  {
+    "id": 2,
+    "nome": "São Carlo Acutis",
+    "imagens": [
+      "https://media.gazetadopovo.com.br/2024/06/03191531/carlo-acutis-720x720.jpg"
+    ],
+    "frases": [
+      "Todos nascem como originais, mas muitos morrem como fotocópias",
+      "Estou feliz em morrer, porque vivi minha vida sem perder nem mesmo um minuto dela com coisas que Deus não gosta",
+      "A Eucaristia é a minha estrada para o céu.",
+      "Jesus, eu confio em vós."
+    ],
+    "biografia": ""
+  },
+  {
+    "id":3,
+    "nome": "Beata Sandra Sabattini",
+    "imagens": [
+      "https://jovensconectados.org.br/wp-content/uploads/2021/05/Sandra-1-1-scaled.jpg"
+    ],
+    "frases": [
+      "Ter medo da morte significa não estar em paz com a vida",
+      "A meta da minha vida é a união com o Senhor, o instrumento para alcançá-la é a oração",
+      "Quero amar e Te amar todos os dias, todos os momentos da minha vida, mesmo nas situações mais absurdas"
+    ],
+    "biografia": ""
+  },
+  {
+    "id": 4,
+    "nome": "São Tarcício",
+    "imagens": [
+      "https://cdn.conventodapenha.org.br/wp-content/uploads/2019/08/04110951/s%C3%A3o-tarc%C3%ADsio.jpg"
+    ],
+    "frases": [
+      "Em tudo, servir a Deus com amor e alegria",
+      "Meu coração é o sacrário vivo de Cristo"
+    ],
+    "biografia": ""
+  },
+  {
+    "id": 5,
+    "nome":"São Pier Giorgio Frassati",
+    "imagens": [
+      "https://www.acidigital.com/sydney08/images/frassati.jpg"
+    ],
+    "frases": [
+      "Verso l'alto!"
+    ],
+    "biografia": ""
+  }
+]
